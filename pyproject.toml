@@ -1,9 +1,9 @@
 [project]
 name = "crawl4ai-server-image"
-version = "0.9.6"
+version = "0.9.7"
 requires-python = ">=3.13,<3.14"
 dependencies = [
-  "crawl4ai==0.9.6",
+  "crawl4ai==0.9.7",
   "fastapi>=0.115.12,<0.137",
   "uvicorn>=0.34.2",
   "gunicorn>=23.0.0",

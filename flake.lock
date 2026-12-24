@@ -3,17 +3,17 @@
     "crawl4ai-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795167914,
-        "narHash": "sha256-BIh8FuJglv2dD1PPOja59hDwrTY2+8uHvJKZPklnCLU=",
+        "lastModified": 1798113327,
+        "narHash": "sha256-i2yYPBF5R+HIjsb3GUwBbOz0IksZLBU6Q4PcA4KMWNk=",
         "owner": "unclecode",
         "repo": "crawl4ai",
-        "rev": "7fc14a5a715636cebb0cb1620be55b292f3db910",
+        "rev": "2bcbc0d03bbe6c5be99212f5eba4b24e98e83068",
         "type": "github"
       },
       "original": {
         "owner": "unclecode",
         "repo": "crawl4ai",
-        "rev": "7fc14a5a715636cebb0cb1620be55b292f3db910",
+        "rev": "2bcbc0d03bbe6c5be99212f5eba4b24e98e83068",
         "type": "github"
       }
     },

@@ -38,7 +38,7 @@
     };
 
     crawl4ai-src = {
-      url = "github:unclecode/crawl4ai/7fc14a5a715636cebb0cb1620be55b292f3db910";
+      url = "github:unclecode/crawl4ai/2bcbc0d03bbe6c5be99212f5eba4b24e98e83068";
       flake = false;
     };
   };
@@ -56,8 +56,8 @@
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
       lib = nixpkgs.lib;
-      version = "0.9.6";
-      revision = "7fc14a5a715636cebb0cb1620be55b292f3db910";
+      version = "0.9.7";
+      revision = "2bcbc0d03bbe6c5be99212f5eba4b24e98e83068";
       python = pkgs.python313;
 
       workspace = uv2nix.lib.workspace.loadWorkspace { workspaceRoot = ./.; };
@@ -151,7 +151,7 @@ os.environ["CRAWL4AI_API_TOKEN"] = secrets.token_hex(32)
 from crawl4ai.__version__ import __version__
 import server
 
-assert __version__ == "0.9.6"
+assert __version__ == "0.9.7"
 assert server.app is not None
 assert server.CHROMIUM_SANDBOX
 assert "--no-sandbox" not in server._browser_extra_args()
@@ -235,7 +235,7 @@ with log_path.open("w+") as log:
                     body = json.load(response)
                     assert response.status == 200
                     assert body["status"] == "ok"
-                    assert body["version"] == "0.9.6"
+                    assert body["version"] == "0.9.7"
                 break
             except urllib.error.URLError:
                 time.sleep(0.5)
